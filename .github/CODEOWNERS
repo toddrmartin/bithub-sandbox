@@ -1,3 +1,0 @@
-/libs/auth/ @toddrmartin/team-eng-auth
-/libs/vault/ @toddrmartin/team-eng-vault
-/libs/shared/ @toddrmartin/team-eng-auth @toddrmartin/team-eng-vault
