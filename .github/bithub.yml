@@ -1,2 +1,3 @@
 review:
   mode: enforce
+  progressive-review: enabled
