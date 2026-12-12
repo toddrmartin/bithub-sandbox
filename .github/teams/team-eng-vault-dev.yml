@@ -2,3 +2,7 @@ version: 1
 owns:
   - "libs/vault/**"
   - "libs/shared/**"
+review:
+  - name: tests
+    paths: ["libs/vault/**/*.spec.ts"]
+    exempt: true
