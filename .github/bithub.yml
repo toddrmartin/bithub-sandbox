@@ -1,2 +1,2 @@
-mode: request
-enforce: true
+review:
+  mode: enforce
